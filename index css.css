@@ -1,0 +1,35 @@
+header {
+    background-color: yellow;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: skyblue;
+}
+
+h3 {
+    text-align: center;
+    color: red;
+
+}
+
+h1 {
+    text-align: center;
+}
+
+big {
+    text-align: center;
+    color: darkgoldenrod;
+
+}
+
+div {
+    text-align: center;
+}
+
+footer {
+    background-color: brown;
+    color: yellowgreen;
+}
